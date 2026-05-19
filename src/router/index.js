@@ -11,14 +11,14 @@ const router = createRouter({
       name: 'home',
       component: HomeView,
     },
-        {
-      path: '/Project',
-      name: 'Project',
+    {
+      path: '/projects',
+      name: 'projects',
       component: ProjectView,
     },
-        {
-      path: '/Contact',
-      name: 'Contact',
+    {
+      path: '/contact',
+      name: 'contact',
       component: ContactView,
     },
   ],
